@@ -60,3 +60,4 @@ footer a:hover,footer a:focus-visible{background-size:100% 2px;color:var(--ac)}
 #top{position:fixed;right:18px;bottom:18px;opacity:0;pointer-events:none;transition:.3s;background:var(--bg)}#top.show{opacity:1;pointer-events:auto}
 .hide{display:none!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}h2.t,.card{opacity:1;transform:none}}
+img.av{object-fit:cover;display:block}
